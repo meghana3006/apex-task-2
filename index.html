@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Smart Task Manager</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <h2>Task Manager</h2>
+    <ul>
+        <li>Home</li>
+        <li>Tasks</li>
+        <li>Contact</li>
+    </ul>
+</nav>
+
+<!-- MAIN GRID -->
+<div class="grid-container">
+
+    <!-- FORM SECTION -->
+    <div class="card">
+        <h3>Add Task</h3>
+
+        <form id="taskForm">
+
+            <input type="text" id="name" placeholder="Your Name">
+            <small class="error" id="nameError"></small>
+
+            <input type="text" id="email" placeholder="Email">
+            <small class="error" id="emailError"></small>
+
+            <input type="text" id="taskInput" placeholder="Enter Task">
+            <small class="error" id="taskError"></small>
+
+            <button type="submit">Add Task</button>
+        </form>
+    </div>
+
+    <!-- TASK LIST -->
+    <div class="card">
+        <h3>Your Tasks</h3>
+        <div id="taskList"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

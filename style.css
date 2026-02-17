@@ -1,0 +1,107 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI;
+}
+
+body{
+    background:linear-gradient(120deg,#2980b9,#2c3e50);
+    color:white;
+}
+
+/* NAVBAR FLEXBOX */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    background:#00000050;
+}
+
+.navbar ul{
+    display:flex;
+    gap:20px;
+    list-style:none;
+}
+
+/* GRID LAYOUT */
+.grid-container{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+    padding:40px;
+}
+
+/* CARD */
+.card{
+    background:#00000040;
+    padding:25px;
+    border-radius:15px;
+}
+
+/* FORM */
+form{
+    display:flex;
+    flex-direction:column;
+}
+
+input{
+    padding:10px;
+    margin-top:10px;
+    border:none;
+    border-radius:8px;
+}
+
+button{
+    margin-top:15px;
+    padding:10px;
+    border:none;
+    background:#00cec9;
+    font-weight:bold;
+    cursor:pointer;
+    border-radius:8px;
+}
+
+button:hover{
+    background:#00b894;
+}
+
+.error{
+    color:#ff7675;
+    font-size:12px;
+}
+
+/* TASK */
+.task{
+    display:flex;
+    justify-content:space-between;
+    background:#ffffff20;
+    padding:10px;
+    margin-top:10px;
+    border-radius:10px;
+}
+
+.completed{
+    text-decoration:line-through;
+    opacity:0.6;
+}
+
+.task button{
+    margin-left:10px;
+    background:#d63031;
+    color:white;
+    padding:5px 10px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .grid-container{
+        grid-template-columns:1fr;
+    }
+
+    .navbar{
+        flex-direction:column;
+        gap:10px;
+    }
+}
